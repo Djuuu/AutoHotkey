@@ -4,7 +4,11 @@
 MsTeamsWIndowName := "ahk_exe ms-teams.exe"
 
 #HotIf WinActive(MsTeamsWIndowName) and GetKeyState("Alt", "P")
-	Capslock & v::Send "(checkmark)"       ; ✔️
+	Capslock & v::Send "✔"                  ; ✔
+#HotIf
+#HotIf WinActive(MsTeamsWIndowName) and GetKeyState("Shift", "P")
+	;Capslock & v::Send "(checkmarkbutton)" ; ✅
+	Capslock & v::Send "✅"
 #HotIf
 #HotIf WinActive(MsTeamsWIndowName)
 	;Capslock & a::Send "(atom)"            ; ⚛️
@@ -15,7 +19,7 @@ MsTeamsWIndowName := "ahk_exe ms-teams.exe"
 	Capslock & c::Send "(constructionsign)" ; 🚧
 
 	Capslock & x::Send "(crossmark)"       ; ❌
-	Capslock & v::Send "(checkmarkbutton)" ; ✅
+	Capslock & v::Send "(checkmark)"       ; ✔️
 #HotIf
 
 #HotIf WinActive(MsTeamsWIndowName) and GetKeyState("Alt", "P")

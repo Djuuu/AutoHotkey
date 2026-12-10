@@ -12,14 +12,16 @@ Capslock & c::Send "🚧"
 
 Capslock & x::Send "❌"
 Capslock & v::Send "✔️"
-#HotIf GetKeyState("Shift", "P")
-	Capslock & v::Send "✔"
-#HotIf
-
-#HotIf GetKeyState("Alt", "P")
+#HotIf GetKeyState("Alt", "P") and GetKeyState("Shift", "P")
 	Capslock & x::Send "☒"
 	Capslock & c::Send "☐"
 	Capslock & v::Send "☑"
+#HotIf
+#HotIf GetKeyState("Alt", "P")
+	Capslock & v::Send "✔"
+#HotIf
+#HotIf GetKeyState("Shift", "P")
+	Capslock & v::Send "✅"
 #HotIf
 
 Capslock & y::Send "¯\_(ツ)_/¯"
@@ -66,3 +68,6 @@ Capslock & m::Send "🎶"
 Capslock & n::Send "🎵"
 
 Capslock & p::Send "💩"
+
+Capslock & -::Send "--------------------------------------------------------------------------------"
+Capslock & _::Send "------------------------------------------------------------------------------------------------------------------------"
